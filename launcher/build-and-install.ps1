@@ -49,10 +49,10 @@ if ($minSdk -and $tvSdk -and [int]$tvSdk -lt $minSdk) {
 # this script keeps no second copy of it. Every step below (build, start, verify, grants) addresses this value.
 $gradleDefault = Select-String -Path 'app\build.gradle' -Pattern "gradleProperty\('launcherApplicationId'\)\.getOrElse\('([^']*)'\)" -ErrorAction SilentlyContinue |
     Select-Object -First 1 | ForEach-Object { $_.Matches[0].Groups[1].Value }
-if (-not $gradleDefault) { $gradleDefault = 'com.gathin.tvhome' }
+if (-not $gradleDefault) { $gradleDefault = 'com.bizdisp.tvhome' }
 $appId = if ($LauncherApplicationId) { $LauncherApplicationId } else { $gradleDefault }
 # The activity and service classes stay in the Java namespace, which does not follow the applicationId. With
-# the default identity the two are the same package and the shorthand "-n com.gathin.tvhome/.MainActivity" is
+# the default identity the two are the same package and the shorthand "-n com.bizdisp.tvhome/.MainActivity" is
 # what every existing doc shows; under an allowlisted id they differ and the shorthand names a class that does
 # not exist, so the class is spelled out. One prefix gives both forms, as in build-and-install.sh.
 $gradleNamespace = Select-String -Path 'app\build.gradle' -Pattern "^\s*namespace\s+['""]([^'""]*)['""]" -ErrorAction SilentlyContinue |

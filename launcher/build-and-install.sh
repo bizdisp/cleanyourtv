@@ -21,7 +21,7 @@ if [ -n "$MIN_SDK" ] && [ -n "$TV_SDK" ] && [ "$TV_SDK" -lt "$MIN_SDK" ]; then
   echo "half would need your own build with a lower minSdk (docs/TROUBLESHOOTING.md)." >&2
   exit 1
 fi
-# The applicationId the APK is built under. Empty leaves app/build.gradle's default (com.gathin.tvhome),
+# The applicationId the APK is built under. Empty leaves app/build.gradle's default (com.bizdisp.tvhome),
 # which is what every set but the ones below wants. LAUNCHER_APPLICATION_ID=<pkg> overrides it, for firmware
 # that only hands HOME to a launcher installed under a name on its allowlist: Xiaomi China sets on Android 14
 # (HyperOS TV 3) want com.ts.launcher, and the same APK under the default falls through to
@@ -37,11 +37,11 @@ DEFAULT_APPLICATION_ID=$(sed -n "s/.*gradleProperty('launcherApplicationId').get
 APP_ID="${LAUNCHER_APPLICATION_ID:-$DEFAULT_APPLICATION_ID}"
 # The activity and service classes stay in the Java namespace, which does not follow the applicationId.
 # With the default identity the two are the same package, and the shorthand component
-# "com.gathin.tvhome/.MainActivity" is what every existing doc and log shows. Under an allowlisted id they
+# "com.bizdisp.tvhome/.MainActivity" is what every existing doc and log shows. Under an allowlisted id they
 # differ, and the shorthand expands to a class that does not exist - `am start -n com.ts.launcher/.MainActivity`
 # answers "Error type 3: Activity class {com.ts.launcher/com.ts.launcher.MainActivity} does not exist" - so
 # the class has to be spelled out. Prefixing with this one value gives "$APP_ID/.MainActivity" in the default
-# case and "$APP_ID/com.gathin.tvhome.MainActivity" otherwise, and the same for the accessibility services.
+# case and "$APP_ID/com.bizdisp.tvhome.MainActivity" otherwise, and the same for the accessibility services.
 APP_CLASS_PKG=$(sed -n "s/^[[:space:]]*namespace[[:space:]]*['\"]\([^'\"]*\)['\"].*/\1/p" app/build.gradle 2>/dev/null | head -n 1 || true)
 [ -n "$APP_CLASS_PKG" ] || APP_CLASS_PKG=$DEFAULT_APPLICATION_ID
 if [ "$APP_ID" = "$APP_CLASS_PKG" ]; then
