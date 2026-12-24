@@ -33,7 +33,7 @@ LAUNCHER_APPLICATION_ID="${LAUNCHER_APPLICATION_ID:-}"
 # The default in app/build.gradle, read from the file so this script does not keep a second copy of it. Every
 # step below (build, start, verify, grants) addresses this one value.
 DEFAULT_APPLICATION_ID=$(sed -n "s/.*gradleProperty('launcherApplicationId').getOrElse('\([^']*\)').*/\1/p" app/build.gradle 2>/dev/null | head -n 1 || true)
-[ -n "$DEFAULT_APPLICATION_ID" ] || DEFAULT_APPLICATION_ID=com.gathin.tvhome
+[ -n "$DEFAULT_APPLICATION_ID" ] || DEFAULT_APPLICATION_ID=com.bizdisp.tvhome
 APP_ID="${LAUNCHER_APPLICATION_ID:-$DEFAULT_APPLICATION_ID}"
 # The activity and service classes stay in the Java namespace, which does not follow the applicationId.
 # With the default identity the two are the same package, and the shorthand component
