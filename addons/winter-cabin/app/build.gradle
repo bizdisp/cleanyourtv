@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.tylerbuza.wintercabin'
+    namespace 'com.bizdisp.wintercabin'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.tylerbuza.wintercabin'
+        applicationId 'com.bizdisp.wintercabin'
         minSdk 26
         targetSdk 34
         versionCode 1

@@ -1,4 +1,4 @@
-package io.github.tylerbuza.wintercabin;
+package com.bizdisp.wintercabin;
 
 import android.app.Activity;
 import android.os.Bundle;

@@ -1,4 +1,4 @@
-package io.github.tylerbuza.wintercabin;
+package com.bizdisp.wintercabin;
 
 import android.service.dreams.DreamService;
 import com.bizdisp.winter.WinterCabinView;

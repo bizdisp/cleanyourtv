@@ -1,4 +1,4 @@
-package io.github.tylerbuza.wintercabin;
+package com.bizdisp.wintercabin;
 
 import com.bizdisp.winter.CabinMotion;
 import org.junit.Test;
