@@ -76,7 +76,7 @@ Install: `adb install -r app/build/outputs/apk/debug/app-debug.apk`. Write down 
 On a TV running CleanYourTV (com.bizdisp.tvhome) or a fork that keeps its card category:
 
 ```bash
-adb shell pm dump io.github.maxhayim.tvhub | grep -B2 -A6 DOCK_CARD
+adb shell pm dump com.bizdisp.tvhub | grep -B2 -A6 DOCK_CARD
 adb shell input keyevent KEYCODE_HOME
 adb logcat -d -s TvHomeCards
 ```
@@ -84,7 +84,7 @@ adb logcat -d -s TvHomeCards
 - [ ] The prompt names TV Hub, its package and the key's first twelve hex digits. **Keep hidden** leaves the ordinary tile.
 - [ ] Hold OK on Settings > Module cards: set TV Hub to Shown; the card replaces the tile, shows "TV Hub · Live channels" focused, and glows blue in the dock.
 - [ ] OK on the card opens TV Hub; holding OK opens App info.
-- [ ] `adb logcat -d -s TvHomeCards` has no rejection line for io.github.maxhayim.tvhub.
+- [ ] `adb logcat -d -s TvHomeCards` has no rejection line for com.bizdisp.tvhub.
 - [ ] Uninstall: the card is gone; reinstall the same build: no new prompt.
 
 ### 7. Platforms
@@ -99,7 +99,7 @@ adb logcat -d -s TvHomeCards
 
 ### 8. Constrained hardware
 On a 1 GB TV: add a playlist with a few thousand channels and a full XMLTV guide; time the refresh;
-scroll the guide with Down held: it should keep up without the TV stalling. `adb shell dumpsys meminfo io.github.maxhayim.tvhub`
+scroll the guide with Down held: it should keep up without the TV stalling. `adb shell dumpsys meminfo com.bizdisp.tvhub`
 after scrolling should stay well under 150 MB total PSS. Settings > Animations off for slow TVs.
 
 ## Results so far

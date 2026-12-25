@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "io.github.maxhayim.tvhub"
+    namespace = "com.bizdisp.tvhub"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "io.github.maxhayim.tvhub"
+        applicationId = "com.bizdisp.tvhub"
         minSdk = 26
         targetSdk = 34
         versionCode = 1
