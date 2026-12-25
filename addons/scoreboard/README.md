@@ -12,12 +12,12 @@ For the [Clean Your TV](../../README.md) launcher it declares a [module card](..
 ## Permissions
 - `PACKAGE_USAGE_STATS` (System AppOps permission, granted via ADB):
   ```bash
-  adb shell appops set com.poppy.scoreboard GET_USAGE_STATS allow
+  adb shell appops set com.bizdisp.scoreboard GET_USAGE_STATS allow
   ```
 
 ## Build and Install
 ```bash
 cd addons/scoreboard && ./gradlew assembleRelease
 adb install -r app/build/outputs/apk/release/app-release.apk
-adb shell appops set com.poppy.scoreboard GET_USAGE_STATS allow
+adb shell appops set com.bizdisp.scoreboard GET_USAGE_STATS allow
 ```

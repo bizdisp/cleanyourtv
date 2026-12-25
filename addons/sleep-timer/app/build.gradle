@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.luyzfernando08.sleeptimer'
+    namespace 'com.bizdisp.sleeptimer'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.luyzfernando08.sleeptimer'
+        applicationId 'com.bizdisp.sleeptimer'
         minSdk 28   // GLOBAL_ACTION_LOCK_SCREEN, which puts the TV to sleep, is Android 9
         targetSdk 34
         versionCode 1

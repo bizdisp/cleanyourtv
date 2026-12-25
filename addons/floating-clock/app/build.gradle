@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.shiruiliu.floatingclock'
+    namespace 'com.bizdisp.floatingclock'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.shiruiliu.floatingclock'
+        applicationId 'com.bizdisp.floatingclock'
         minSdk 26
         targetSdk 34
         versionCode 1

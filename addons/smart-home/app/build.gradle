@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.smarthome'
+    namespace 'com.bizdisp.smarthome'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.smarthome'
+        applicationId 'com.bizdisp.smarthome'
         minSdk 26
         targetSdk 34
         versionCode 1

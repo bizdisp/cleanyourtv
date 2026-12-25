@@ -3,7 +3,7 @@
 Opens the app you choose every time the screen turns on, so the TV wakes straight into YouTube, your live
 TV app or whatever you watch first, instead of the home screen. Separate from the launcher.
 
-Package `io.github.luyzfernando08.wakeapp`. You see it as **Open on wake** (Portuguese: **Abrir ao ligar**).
+Package `com.bizdisp.wakeapp`. You see it as **Open on wake** (Portuguese: **Abrir ao ligar**).
 On cleanyourtv's Home it is also a module card, **Open on wake**, which opens its settings.
 
 ## Settings
@@ -76,7 +76,7 @@ Then press Home and answer **Show card** if you want the card; Keep hidden leave
   overlay window. On Android 9 it is not needed. On Android 10 and later, without it nothing opens: on a Philco
   (Android 14) with the grant revoked the screen woke and the app stayed shut, and with it granted the app opened.
   The install script grants it; if you install the APK another way, run
-  `adb shell appops set io.github.luyzfernando08.wakeapp SYSTEM_ALERT_WINDOW allow`.
+  `adb shell appops set com.bizdisp.wakeapp SYSTEM_ALERT_WINDOW allow`.
 - **App list**: a `<queries>` entry for launcher apps, so the picker can list them. No `QUERY_ALL_PACKAGES`.
 - No network, no storage permission, nothing collected. Settings stay in the app's private preferences.
 - **`WatchService`** is exported only to callers holding `WRITE_SECURE_SETTINGS`, which the adb shell has and

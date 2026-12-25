@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.luyzfernando08.tvstatic'
+    namespace 'com.bizdisp.tvstatic'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.luyzfernando08.tvstatic'
+        applicationId 'com.bizdisp.tvstatic'
         minSdk 26
         targetSdk 34
         versionCode 1

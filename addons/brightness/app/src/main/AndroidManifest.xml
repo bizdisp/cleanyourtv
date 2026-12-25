@@ -20,7 +20,7 @@
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <!-- The quick bar, for a remote button: map it in the launcher's app_keys as
-             hold:<keycode>:io.github.maxhayim.brightness/.QuickActivity. The tile and the card open the settings. -->
+             hold:<keycode>:com.bizdisp.brightness/.QuickActivity. The tile and the card open the settings. -->
         <activity
             android:name=".QuickActivity"
             android:taskAffinity=""
@@ -70,13 +70,13 @@
             </intent-filter>
         </receiver>
 
-        <!-- Normal screen from ADB: am broadcast -a io.github.maxhayim.brightness.OFF -n io.github.maxhayim.brightness/.OffReceiver
+        <!-- Normal screen from ADB: am broadcast -a com.bizdisp.brightness.OFF -n com.bizdisp.brightness/.OffReceiver
              Open to any sender on purpose: it can only switch dimming off, never on. -->
         <receiver
             android:name=".OffReceiver"
             android:exported="true">
             <intent-filter>
-                <action android:name="io.github.maxhayim.brightness.OFF" />
+                <action android:name="com.bizdisp.brightness.OFF" />
             </intent-filter>
         </receiver>
     </application>

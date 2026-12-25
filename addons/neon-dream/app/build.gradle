@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.smartgenius2.neondream'
+    namespace 'com.bizdisp.neondream'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.smartgenius2.neondream'
+        applicationId 'com.bizdisp.neondream'
         minSdk 26
         targetSdk 34
         versionCode 1

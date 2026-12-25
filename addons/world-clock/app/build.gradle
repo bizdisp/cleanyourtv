@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 android {
-    namespace 'io.github.savioronezero.worldclock'
+    namespace 'com.bizdisp.worldclock'
     compileSdk 34
     defaultConfig {
-        applicationId 'io.github.savioronezero.worldclock'
+        applicationId 'com.bizdisp.worldclock'
         minSdk 26
         targetSdk 34
         versionCode 2

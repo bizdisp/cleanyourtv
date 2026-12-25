@@ -5,7 +5,7 @@
 # Usage: TV_HOST=192.168.1.50 addons/sleep-timer/build-and-install.sh
 #        TV_HOST=192.168.1.50 addons/sleep-timer/build-and-install.sh --uninstall
 # Try it without waiting (adb only): a 70 s timer, the warning after 10 s:
-#        TV_HOST=192.168.1.50 tools/tv.py 'am broadcast -n io.github.luyzfernando08.sleeptimer/.AlarmReceiver -a io.github.luyzfernando08.sleeptimer.TEST --ei seconds 70'
+#        TV_HOST=192.168.1.50 tools/tv.py 'am broadcast -n com.bizdisp.sleeptimer/.AlarmReceiver -a com.bizdisp.sleeptimer.TEST --ei seconds 70'
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && (pwd -W 2>/dev/null || pwd))"
 TOOLS="$HERE/../../tools"
@@ -14,7 +14,7 @@ PY="$TOOLS/venv/bin/python"
 [ -x "$PY" ] || PY="$TOOLS/venv/Scripts/python.exe"
 [ -x "$PY" ] || { echo "run: python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt" >&2; exit 1; }
 export MSYS_NO_PATHCONV=1
-PKG=io.github.luyzfernando08.sleeptimer
+PKG=com.bizdisp.sleeptimer
 SVC=$PKG/$PKG.SleepService
 tv() { "$PY" -I "$TOOLS/tv.py" "$@"; }
 

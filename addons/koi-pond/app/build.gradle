@@ -7,11 +7,11 @@ dependencies {
 }
 
 android {
-    namespace 'io.github.nottoobright.koipond'
+    namespace 'com.bizdisp.koipond'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.nottoobright.koipond'
+        applicationId 'com.bizdisp.koipond'
         minSdk 26
         targetSdk 34
         versionCode 1

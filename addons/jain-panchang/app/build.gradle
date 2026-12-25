@@ -1,8 +1,8 @@
 plugins { id 'com.android.application' }
 android {
-    namespace 'com.jainpanchang.tv'
+    namespace 'com.bizdisp.jainpanchang'
     compileSdk 34
-    defaultConfig { applicationId 'com.jainpanchang.tv'; minSdk 24; targetSdk 34; versionCode 2; versionName '1.1' }
+    defaultConfig { applicationId 'com.bizdisp.jainpanchang'; minSdk 24; targetSdk 34; versionCode 2; versionName '1.1' }
     buildTypes { release {
         minifyEnabled false
         signingConfig signingConfigs.debug

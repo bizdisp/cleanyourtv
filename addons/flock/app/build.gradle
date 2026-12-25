@@ -7,11 +7,11 @@ dependencies {
 }
 
 android {
-    namespace 'io.github.cleanyourtv.flock'
+    namespace 'com.bizdisp.flock'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.cleanyourtv.flock'
+        applicationId 'com.bizdisp.flock'
         minSdk 26
         targetSdk 34
         versionCode 1

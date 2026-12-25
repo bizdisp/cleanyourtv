@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.poppy.scoreboard'
+    namespace 'com.bizdisp.scoreboard'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.poppy.scoreboard'
+        applicationId 'com.bizdisp.scoreboard'
         minSdk 26
         targetSdk 34
         versionCode 1

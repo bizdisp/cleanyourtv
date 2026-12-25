@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.shivamsingh262.photoprints'
+    namespace 'com.bizdisp.photoprints'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.shivamsingh262.photoprints'
+        applicationId 'com.bizdisp.photoprints'
         minSdk 26
         targetSdk 34
         versionCode 1

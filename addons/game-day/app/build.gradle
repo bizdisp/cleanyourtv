@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.justinnewman.gameday'
+    namespace 'com.bizdisp.gameday'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.justinnewman.gameday'
+        applicationId 'com.bizdisp.gameday'
         minSdk 26
         targetSdk 34
         versionCode 1

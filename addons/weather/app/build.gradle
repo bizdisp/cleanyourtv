@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.sumyabazar1.weather'
+    namespace 'com.bizdisp.weather'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.sumyabazar1.weather'
+        applicationId 'com.bizdisp.weather'
         minSdk 26
         targetSdk 34
         versionCode 1

@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.nickld.frigateglance'
+    namespace 'com.bizdisp.frigateglance'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.nickld.frigateglance'
+        applicationId 'com.bizdisp.frigateglance'
         minSdk 26
         targetSdk 34
         versionCode 1

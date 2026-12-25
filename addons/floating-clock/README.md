@@ -8,7 +8,7 @@ The whole clock drifts imperceptibly around the screen for burn-in protection, d
 On cleanyourtv's Home it is also a module card, **Floating Clock**: press OK on it to start the clock at once, and
 any key to return.
 
-- Package: `io.github.shiruiliu.floatingclock`
+- Package: `com.bizdisp.floatingclock`
 - Author: [@shirui-liu](https://github.com/shirui-liu)
 - Tested on: TCL Google TV (`TCL C02_2K_GLB`, Android 9)
 
@@ -40,7 +40,7 @@ Press Home: the launcher asks once whether to show the card.
 Settings > Device Preferences > Screen saver > **Floating Clock** (the menu's name depends on the TV), or:
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components io.github.shiruiliu.floatingclock/.FloatingClockDream'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.bizdisp.floatingclock/.FloatingClockDream'
 ```
 
 To see it without waiting, start the screensaver now:
@@ -52,7 +52,7 @@ TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'am start -n com.android.sy
 ## Remove
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall io.github.shiruiliu.floatingclock'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.bizdisp.floatingclock'
 ```
 
 If it was the screensaver, pick another one in Settings.

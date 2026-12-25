@@ -170,7 +170,7 @@ in this folder is that screen on the tested TV, and the bullets below are what t
 
 ## Package and files
 
-- Package `com.tungpv.lichvannien` (my call), app label "Lịch Vạn Niên" (app label may have diacritics;
+- Package `com.bizdisp.lichvannien` (my call), app label "Lịch Vạn Niên" (app label may have diacritics;
   only the card label is ASCII).
 - `addons/lich-van-nien/`: `settings.gradle`, `build.gradle`, `gradle.properties`, `gradlew*`, `gradle/`,
   `.gitignore`, `local.properties`, `app/` (manifest, `CalendarActivity`, `RingView`, `DayUpdater`,

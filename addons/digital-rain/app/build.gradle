@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.dennisoleary.digitalrain'
+    namespace 'com.bizdisp.digitalrain'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.dennisoleary.digitalrain'
+        applicationId 'com.bizdisp.digitalrain'
         minSdk 26
         targetSdk 34
         versionCode 1

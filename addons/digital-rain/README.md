@@ -7,7 +7,7 @@ change as they fall. It is drawn on the TV at about 20 frames a second, with no 
 On cleanyourtv's Home it is also a module card, **Digital Rain**: press OK on it to start the rain at once, and
 Back to leave.
 
-- Package: `io.github.dennisoleary.digitalrain`
+- Package: `com.bizdisp.digitalrain`
 - Author: [@dennis-oleary](https://github.com/dennis-oleary)
 - Tested on: NVIDIA SHIELD Android TV Pro 2019 (Android TV 11)
 
@@ -33,7 +33,7 @@ Press Home: the launcher asks once whether to show the card.
 Settings > Device Preferences > Screen saver > **Digital Rain** (the menu's name depends on the TV), or:
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components io.github.dennisoleary.digitalrain/.RainDream'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.bizdisp.digitalrain/.RainDream'
 ```
 
 To see it without waiting, start the screensaver now:
@@ -51,7 +51,7 @@ in the constructor sets how long the trails stay.
 ## Remove
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall io.github.dennisoleary.digitalrain'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.bizdisp.digitalrain'
 ```
 
 If it was the screensaver, pick another one in Settings.

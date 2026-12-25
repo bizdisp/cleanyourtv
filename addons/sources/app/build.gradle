@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.sources'
+    namespace 'com.bizdisp.sources'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.sources'
+        applicationId 'com.bizdisp.sources'
         minSdk 26
         targetSdk 34
         versionCode 1

@@ -70,7 +70,7 @@
              has it, ordinary apps don't. -->
         <provider
             android:name=".PicturesProvider"
-            android:authorities="io.github.maxhayim.startupbranding.pictures"
+            android:authorities="com.bizdisp.startupbranding.pictures"
             android:exported="true"
             android:permission="android.permission.WRITE_SECURE_SETTINGS" />
     </application>

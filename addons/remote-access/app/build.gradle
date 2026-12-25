@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.remoteaccess'
+    namespace 'com.bizdisp.remoteaccess'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.remoteaccess'
+        applicationId 'com.bizdisp.remoteaccess'
         minSdk 26
         targetSdk 34
         versionCode 1

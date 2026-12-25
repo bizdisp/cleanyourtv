@@ -30,7 +30,7 @@ if (-not (Test-Path (Join-Path $tools 'tv.py'))) {
 $py = Join-Path $tools 'venv\Scripts\python.exe'
 if (-not (Test-Path $py)) { throw 'run: python -m venv tools\venv; tools\venv\Scripts\python.exe -m pip install -r tools\requirements.txt' }
 $tvpy = Join-Path $tools 'tv.py'
-$pkg = 'io.github.pbanddev.tatami'
+$pkg = 'com.bizdisp.tatami'
 $dream = "$pkg/.FloorPlanDream"
 # The screensaver the TV had before the first run, so -Uninstall can put it back.
 $before = '/data/local/tmp/cyt-tatami-before'

@@ -29,7 +29,7 @@
             </intent-filter>
         </receiver>
         <!-- The quick bar, for a remote button: map it in the launcher's app_keys as
-             hold:<keycode>:io.github.luyzfernando08.sleeptimer/.QuickActivity. The tile and the card open the picker. -->
+             hold:<keycode>:com.bizdisp.sleeptimer/.QuickActivity. The tile and the card open the picker. -->
         <activity
             android:name=".QuickActivity"
             android:taskAffinity=""

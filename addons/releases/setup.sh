@@ -12,7 +12,7 @@ FILE="${1:-$HERE/servers.json}"
 PY="$HERE/../../tools/venv/bin/python"
 [ -x "$PY" ] || { echo "run: python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt" >&2; exit 1; }
 "$PY" -I -c 'import json, sys; json.load(open(sys.argv[1]))' "$FILE" || { echo "$FILE is not valid JSON" >&2; exit 1; }
-PKG=dev.mpauwels.releases
+PKG=com.bizdisp.releases
 STAGE=/data/local/tmp/releases-servers.json
 tv() { "$PY" -I "$HERE/../../tools/tv.py" "$@"; }
 

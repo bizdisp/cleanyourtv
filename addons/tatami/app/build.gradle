@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.pbanddev.tatami.app'
+    namespace 'com.bizdisp.tatami.app'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.pbanddev.tatami'
+        applicationId 'com.bizdisp.tatami'
         minSdk 26
         targetSdk 34
         versionCode 1

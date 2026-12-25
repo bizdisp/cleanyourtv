@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.majnioui.tv.prayer'
+    namespace 'com.bizdisp.prayertimes'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.majnioui.tv.prayer'
+        applicationId 'com.bizdisp.prayertimes'
         minSdk 26
         targetSdk 34
         versionCode 1

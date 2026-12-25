@@ -26,7 +26,7 @@ It is the same app as [saranshj4/jain-panchang-tv](https://github.com/saranshj4/
 with the same package name. If you installed the APK from there, uninstall it first: the two are
 signed with different keys, so one cannot update the other.
 
-To remove it: `pm uninstall com.jainpanchang.tv`.
+To remove it: `pm uninstall com.bizdisp.jainpanchang`.
 
 ## Remote
 

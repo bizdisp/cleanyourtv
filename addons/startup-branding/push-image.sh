@@ -17,7 +17,7 @@ PY=venv/bin/python
 [ -x "$PY" ] || PY=venv/Scripts/python.exe
 [ -x "$PY" ] || { echo "run: python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt" >&2; exit 1; }
 export MSYS_NO_PATHCONV=1
-PKG=io.github.maxhayim.startupbranding
+PKG=com.bizdisp.startupbranding
 URI=content://$PKG.pictures
 TMP=/data/local/tmp/startup-branding-picture
 tv() { "$PY" -I tv.py "$@"; }

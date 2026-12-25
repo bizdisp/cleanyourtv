@@ -14,7 +14,7 @@ On cleanyourtv's Home it is also a module card, **Neon Dream**: press OK to open
 Changes apply the next time the screensaver starts. This began as a launcher feature
 ([#2262](https://github.com/Gathin23/cleanyourtv/pull/2262)) and moved here so the launcher stays untouched.
 
-- Package: `io.github.smartgenius2.neondream`
+- Package: `com.bizdisp.neondream`
 - Author: [@SmartGenius2](https://github.com/SmartGenius2)
 - Tested on: Challenger R3 (Android TV 11)
 
@@ -40,7 +40,7 @@ Press Home: the launcher asks once whether to show the card.
 Open the card and choose **Choose screensaver…**, then pick **Neon Dream** (the menu's name depends on the TV), or:
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components io.github.smartgenius2.neondream/.NeonDream'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.bizdisp.neondream/.NeonDream'
 ```
 
 To see it without waiting, start the screensaver now:
@@ -52,7 +52,7 @@ TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'am start -n com.android.sy
 ## Remove
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall io.github.smartgenius2.neondream'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.bizdisp.neondream'
 ```
 
 If it was the screensaver, pick another one in Settings.

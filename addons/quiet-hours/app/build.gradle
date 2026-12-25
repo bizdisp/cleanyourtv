@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.quiethours'
+    namespace 'com.bizdisp.quiethours'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.quiethours'
+        applicationId 'com.bizdisp.quiethours'
         minSdk 26
         targetSdk 34
         versionCode 1

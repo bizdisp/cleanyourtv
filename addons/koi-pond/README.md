@@ -27,7 +27,7 @@ On cleanyourtv's Home it is a module card, **Koi Pond**:
 
 As a screensaver any key wakes the TV, as usual.
 
-- Package: `io.github.nottoobright.koipond`
+- Package: `com.bizdisp.koipond`
 - Author: [@nottoobright](https://github.com/nottoobright)
 - Tested on: TCL Smart TV Pro G08 (G08_4K_GB), Google TV 14, firmware UTT2.250416.001, 7 Nov 2026: card and screensaver, all five times of day, rain, pebbles and the breathing guide; about 10 ms a frame (99th percentile 12 ms, 16 ms in the rain) against a 33 ms budget; any key wakes the screensaver back to Home. `am start com.android.systemui/.Somnambulator` does not start a screensaver on this TV; a short `screen_off_timeout` does
 
@@ -68,14 +68,14 @@ TV_HOST=<tv ip> addons/koi-pond/build-and-install.sh --uninstall
 ```
 
 puts the previous screensaver back and removes the app. Without the script: pick another screensaver in Settings,
-then `TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall io.github.nottoobright.koipond'`.
+then `TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.bizdisp.koipond'`.
 
 ## See a time of day or the rain now
 
 The card's screen takes three extras, handy for a screenshot:
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'am start -n io.github.nottoobright.koipond/.PondActivity --ei minute 1260 --ez rain true'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'am start -n com.bizdisp.koipond/.PondActivity --ei minute 1260 --ez rain true'
 ```
 
 `minute` fixes the clock (minutes after midnight: 360 dawn, 720 day, 1050 golden hour, 1140 dusk, 1260 night),

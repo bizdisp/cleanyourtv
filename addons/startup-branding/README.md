@@ -31,7 +31,7 @@ restart: see [Limits](#limits). It never pretends to be part of the TV's startup
 ## Permissions
 
 None. No internet: nothing leaves the TV. No storage permission: pictures live in the app's own folder
-(`Android/data/io.github.maxhayim.startupbranding/files/pictures`). No overlay, accessibility, foreground service,
+(`Android/data/com.bizdisp.startupbranding/files/pictures`). No overlay, accessibility, foreground service,
 start at boot, accounts, telemetry, ads or libraries.
 
 - Package visibility is limited to the file picker and the TV's device-name and device-info settings screens, to
@@ -76,7 +76,7 @@ The home app is in front after every boot, so it can do what an add-on can't. A 
 **not part of this add-on and off by default**:
 
 - A launcher setting such as "Open after boot", off unless the owner turns it on, naming one activity (for this
-  add-on, `io.github.maxhayim.startupbranding/.Welcome`).
+  add-on, `com.bizdisp.startupbranding/.Welcome`).
 - Once per boot, when Home first appears, the launcher starts it. If the welcome screen is off, `.Welcome` closes at
   once, so nothing shows.
 - Nothing else changes: no permissions for the launcher, no change to Home's behaviour while the setting is off.

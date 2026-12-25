@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.adblocking'
+    namespace 'com.bizdisp.adblocking'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.adblocking'
+        applicationId 'com.bizdisp.adblocking'
         minSdk 26
         targetSdk 34
         versionCode 1

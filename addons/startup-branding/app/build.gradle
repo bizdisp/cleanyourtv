@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.startupbranding'
+    namespace 'com.bizdisp.startupbranding'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.startupbranding'
+        applicationId 'com.bizdisp.startupbranding'
         minSdk 26
         targetSdk 34
         versionCode 1

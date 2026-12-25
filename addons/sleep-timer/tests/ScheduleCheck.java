@@ -1,4 +1,4 @@
-package io.github.luyzfernando08.sleeptimer;
+package com.bizdisp.sleeptimer;
 import java.time.*; import java.util.*;
 public class ScheduleCheck {
  static ZoneId z=ZoneId.of("Europe/Berlin");

@@ -18,7 +18,7 @@ $Calendars = (Resolve-Path $Calendars).Path
 Set-Location (Join-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) 'tools')
 $py = 'venv\Scripts\python.exe'
 if (-not (Test-Path $py)) { throw 'run: python -m venv tools\venv; tools\venv\Scripts\python.exe -m pip install -r tools\requirements.txt' }
-$pkg = 'io.github.justinnewman.gameday'
+$pkg = 'com.bizdisp.gameday'
 $uri = "content://$pkg.files"
 $tmp = '/data/local/tmp/gameday-calendars.txt'
 function Tv([string]$cmd) { & $py -I tv.py $cmd; if ($LASTEXITCODE) { throw "tv.py failed: $cmd" } }

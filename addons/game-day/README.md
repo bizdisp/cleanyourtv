@@ -68,7 +68,7 @@ TV_HOST=<tv ip> addons/game-day/setup.sh        # Windows: addons\game-day\setup
 It replaces the list on the TV and prints how each calendar loaded. Links are never printed or shown in full: the
 settings show `calendar.google.com/…`.
 
-On Home, set the launcher's `game_day` key to `io.github.justinnewman.gameday` in `config.xml` or a theme (see
+On Home, set the launcher's `game_day` key to `com.bizdisp.gameday` in `config.xml` or a theme (see
 [`docs/switches.md`](../../docs/switches.md)). With your theme's F1 panel (`race_calendar`) on as well, the F1
 weekend joins the rotation as one turn. Use either that or an F1 calendar here, not both, or the weekend shows
 twice.
@@ -87,8 +87,8 @@ Press Home: the launcher asks once whether to show the card.
 
 **TCL sets:** the firmware's app boot manager (`TclAppBoot`) refuses to start an app for another app unless it
 has TCL's `AUTO_START` app-op, so Home sees no games and the script gets "Could not find provider". The setup
-scripts allow it for Game Day; to do it by hand: `tools/tv.py 'appops set io.github.justinnewman.gameday AUTO_START allow'`.
-Seen on a TCL 55Q77K (Google TV 14); `appops reset io.github.justinnewman.gameday` undoes it.
+scripts allow it for Game Day; to do it by hand: `tools/tv.py 'appops set com.bizdisp.gameday AUTO_START allow'`.
+Seen on a TCL 55Q77K (Google TV 14); `appops reset com.bizdisp.gameday` undoes it.
 
 ## Permissions
 

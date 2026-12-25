@@ -15,7 +15,7 @@ cd "$(dirname "$0")/../../tools"
 : "${TV_HOST:?set TV_HOST to the TV IP address, e.g. TV_HOST=192.168.1.50 $0 ~/Pictures/TV}"
 PY=venv/bin/python
 [ -x "$PY" ] || { echo "run: python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt" >&2; exit 1; }
-DIR=/sdcard/Android/data/io.github.shivamsingh262.photoprints/files/photos
+DIR=/sdcard/Android/data/com.bizdisp.photoprints/files/photos
 tv() { "$PY" -I tv.py "$@"; }
 
 if [ "$SRC" = --clear ]; then

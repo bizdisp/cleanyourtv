@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 android {
-    namespace 'io.github.shaharukhs.tvinspector'
+    namespace 'com.bizdisp.tvinspector'
     compileSdk 34
     buildFeatures { aidl false }
-    defaultConfig { applicationId 'io.github.shaharukhs.tvinspector'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    defaultConfig { applicationId 'com.bizdisp.tvinspector'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
     buildTypes { release {
         minifyEnabled true
         shrinkResources true

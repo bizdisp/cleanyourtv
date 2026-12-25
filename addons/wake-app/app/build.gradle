@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.luyzfernando08.wakeapp'
+    namespace 'com.bizdisp.wakeapp'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.luyzfernando08.wakeapp'
+        applicationId 'com.bizdisp.wakeapp'
         minSdk 26
         targetSdk 34
         versionCode 1

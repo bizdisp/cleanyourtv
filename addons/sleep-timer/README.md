@@ -4,9 +4,9 @@ A sleep timer for Android TV: pick 15, 30, 60, 90 or 120 minutes, and the TV goe
 out. One minute before, a small countdown shows over whatever is playing with **15 more minutes** and
 **Turn off now**; if nobody answers, the TV goes to standby. Back leaves the warning but not the timer.
 
-Package `io.github.luyzfernando08.sleeptimer`. You see it as **Sleep Timer** (Portuguese: **Desligar**). On
+Package `com.bizdisp.sleeptimer`. You see it as **Sleep Timer** (Portuguese: **Desligar**). On
 cleanyourtv's Home it is also a module card, **Sleep Timer**, which opens the picker. A remote button mapped to
-its quick bar (the launcher's `app_keys`: `hold:178:io.github.luyzfernando08.sleeptimer/.QuickActivity`) opens a
+its quick bar (the launcher's `app_keys`: `hold:178:com.bizdisp.sleeptimer/.QuickActivity`) opens a
 small bar at the bottom over whatever is playing: Left/Right pick the time, OK closes it. `.BedtimeActivity` in its
 place is bedtime in one press: a 30-minute timer plus the Brightness add-on's night mode when it is installed, both
 off again on the next press. The picker shows when the
@@ -90,7 +90,7 @@ To test wake from standby using the protected ADB test receiver:
 
 ```sh
 # Set a one-off screen wake in 60 seconds, then put the TV in standby with its remote.
-tools/venv/bin/python -I tools/tv.py 'am broadcast -a io.github.luyzfernando08.sleeptimer.TEST -n io.github.luyzfernando08.sleeptimer/.AlarmReceiver --ez wake true --ei seconds 60'
+tools/venv/bin/python -I tools/tv.py 'am broadcast -a com.bizdisp.sleeptimer.TEST -n com.bizdisp.sleeptimer/.AlarmReceiver --ez wake true --ei seconds 60'
 ```
 
 This test leaves the saved weekly schedule unchanged.
@@ -104,7 +104,7 @@ Run with JDK 17 from the repository root (output stays in the ignored work folde
 ```sh
 mkdir -p work/schedule-check
 javac -d work/schedule-check addons/sleep-timer/app/src/main/java/io/github/luyzfernando08/sleeptimer/ScheduleRules.java addons/sleep-timer/tests/ScheduleCheck.java
-java -cp work/schedule-check io.github.luyzfernando08.sleeptimer.ScheduleCheck
+java -cp work/schedule-check com.bizdisp.sleeptimer.ScheduleCheck
 ```
 
 ## Tested on

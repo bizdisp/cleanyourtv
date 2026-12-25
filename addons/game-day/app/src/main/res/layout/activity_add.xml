@@ -58,7 +58,7 @@
                 android:orientation="vertical" />
         </ScrollView>
 
-        <io.github.justinnewman.gameday.ColourGrid android:id="@+id/grid" android:layout_width="match_parent"
+        <com.bizdisp.gameday.ColourGrid android:id="@+id/grid" android:layout_width="match_parent"
             android:layout_height="wrap_content" android:layout_marginTop="8dp" android:visibility="gone" />
         <TextView android:id="@+id/colourName" android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="16dp" android:textSize="18sp" android:textColor="#FFFFFFFF" android:visibility="gone" />

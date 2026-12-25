@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.brightness'
+    namespace 'com.bizdisp.brightness'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.brightness'
+        applicationId 'com.bizdisp.brightness'
         minSdk 26
         targetSdk 34
         versionCode 1

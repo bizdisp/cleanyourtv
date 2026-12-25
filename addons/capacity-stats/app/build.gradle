@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 android {
-    namespace 'com.lionlev.tv.capacity'
+    namespace 'com.bizdisp.capacitystats'
     compileSdk 34
     buildFeatures { aidl false }
-    defaultConfig { applicationId 'com.lionlev.tv.capacity'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    defaultConfig { applicationId 'com.bizdisp.capacitystats'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
     buildTypes { release {
         minifyEnabled true
         shrinkResources true

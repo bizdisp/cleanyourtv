@@ -14,7 +14,7 @@ PY="$TOOLS/venv/bin/python"
 [ -x "$PY" ] || PY="$TOOLS/venv/Scripts/python.exe"
 [ -x "$PY" ] || { echo "run: python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt" >&2; exit 1; }
 export MSYS_NO_PATHCONV=1
-PKG=io.github.luyzfernando08.wakeapp
+PKG=com.bizdisp.wakeapp
 tv() { "$PY" -I "$TOOLS/tv.py" "$@"; }
 
 APP=""

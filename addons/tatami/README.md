@@ -12,7 +12,7 @@ default they take turns:
 
 ![Tatami full screen: Nagaya's walls glide and its doors swing, a dip to dark swaps it for Yojōhan, and one room grows as the next shrinks](https://raw.githubusercontent.com/PBandDev/tatami-home/bf3b3d9eaa09572d4a962dc57241dd48c000991c/docs/tatami.webp)
 
-- Package: `io.github.pbanddev.tatami`
+- Package: `com.bizdisp.tatami`
 - Author: [PBandDev](https://github.com/PBandDev) ([issues](https://github.com/PBandDev/tatami-home/issues))
 - Tested on: Sony Android TV 10 (model private), 1080p, a steady 60 fps
 

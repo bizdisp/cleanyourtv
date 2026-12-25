@@ -8,7 +8,7 @@ time and the date, and moves a little at each sweep so it does not burn in.
 On cleanyourtv's Home it is also a module card, **Photo Prints**: press OK on it to start the same slideshow at
 once, and Back to leave.
 
-- Package: `io.github.shivamsingh262.photoprints`
+- Package: `com.bizdisp.photoprints`
 - Author: [@shivamsingh262](https://github.com/shivamsingh262)
 - Tested on: Sony BRAVIA KD-65X82L (Google TV 12)
 
@@ -33,7 +33,7 @@ Press Home: the launcher asks once whether to show the card.
 ## Add your photos
 
 The photos live in the app's own folder on the TV:
-`/sdcard/Android/data/io.github.shivamsingh262.photoprints/files/photos`. On a Mac, `photos.sh` fills it from a
+`/sdcard/Android/data/com.bizdisp.photoprints/files/photos`. On a Mac, `photos.sh` fills it from a
 folder, resizing each photo to 1280 px first (HEIC included) and writing the date it was taken into the name:
 
 ```bash
@@ -55,13 +55,13 @@ prints stay empty and the screen keeps showing the folder.
 Settings > System > Ambient mode or Screen saver > **Photo Prints** (the menu's name depends on the TV), or:
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components io.github.shivamsingh262.photoprints/.PrintsDream'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.bizdisp.photoprints/.PrintsDream'
 ```
 
 ## Remove
 
 ```bash
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall io.github.shivamsingh262.photoprints'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.bizdisp.photoprints'
 ```
 
 This removes the photos folder with it. If it was the screensaver, pick another one in Settings.

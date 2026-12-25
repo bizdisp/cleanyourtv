@@ -8,7 +8,7 @@ glow. On any other Android TV home it is an ordinary app.
 ![Brightness in night mode at 40 %, warm, over its own settings](screenshot.jpg)
 
 A remote button mapped to its quick bar (the launcher's `app_keys`:
-`hold:191:io.github.maxhayim.brightness/.QuickActivity` puts it on a held Netflix button) opens a small bar at
+`hold:191:com.bizdisp.brightness/.QuickActivity` puts it on a held Netflix button) opens a small bar at
 the bottom over whatever is playing: Left/Right step the brightness, OK closes it. `.NightToggleActivity` in its
 place switches night mode in one press, and the next press puts back what it replaced (the schedule, or off);
 Sleep Timer's bedtime button uses it too. The tile and the card open the settings, one list worked with the remote
@@ -33,8 +33,8 @@ The layer never goes below 1 %. Below about 5 % the picture is hard to see, so t
 dark to find the way, any of these gives the normal screen back:
 
 - open Brightness and press OK on **Dimming**;
-- from a computer, `adb shell am broadcast -a io.github.maxhayim.brightness.OFF -n io.github.maxhayim.brightness/.OffReceiver`;
-- `adb shell am force-stop io.github.maxhayim.brightness`, or uninstalling it.
+- from a computer, `adb shell am broadcast -a com.bizdisp.brightness.OFF -n com.bizdisp.brightness/.OffReceiver`;
+- `adb shell am force-stop com.bizdisp.brightness`, or uninstalling it.
 
 ## The TV's own picture
 

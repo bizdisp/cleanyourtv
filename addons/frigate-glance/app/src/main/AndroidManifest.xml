@@ -43,7 +43,7 @@
             android:exported="false"
             android:excludeFromRecents="true"
             android:launchMode="singleTask"
-            android:taskAffinity="io.github.nickld.frigateglance.fullscreen"
+            android:taskAffinity="com.bizdisp.frigateglance.fullscreen"
             android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen" />
 
         <service

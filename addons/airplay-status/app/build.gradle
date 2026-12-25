@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.airplaystatus'
+    namespace 'com.bizdisp.airplaystatus'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.airplaystatus'
+        applicationId 'com.bizdisp.airplaystatus'
         minSdk 26
         targetSdk 34
         versionCode 1

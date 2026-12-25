@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 android {
-    namespace 'io.github.yourvoldemort.panchang'
+    namespace 'com.bizdisp.hinducalendar'
     compileSdk 34
     buildFeatures { aidl false }
-    defaultConfig { applicationId 'io.github.yourvoldemort.panchang'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    defaultConfig { applicationId 'com.bizdisp.hinducalendar'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
     buildTypes { release {
         minifyEnabled true
         shrinkResources true

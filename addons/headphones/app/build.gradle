@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'io.github.maxhayim.headphones'
+    namespace 'com.bizdisp.headphones'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'io.github.maxhayim.headphones'
+        applicationId 'com.bizdisp.headphones'
         minSdk 26
         targetSdk 34
         versionCode 1
