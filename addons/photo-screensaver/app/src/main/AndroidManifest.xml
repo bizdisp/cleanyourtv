@@ -18,7 +18,7 @@
         android:banner="@drawable/banner"
         android:supportsRtl="true">
 
-        <!-- `settings put secure screensaver_components com.gathin.photodream/.PhotoDream` (sync.sh does it). -->
+        <!-- `settings put secure screensaver_components com.bizdisp.photodream/.PhotoDream` (sync.sh does it). -->
         <service
             android:name=".PhotoDream"
             android:label="@string/dream_name"
@@ -59,7 +59,7 @@
              it, ordinary apps don't. -->
         <provider
             android:name=".FilesProvider"
-            android:authorities="com.gathin.photodream.files"
+            android:authorities="com.bizdisp.photodream.files"
             android:exported="true"
             android:permission="android.permission.WRITE_SECURE_SETTINGS" />
     </application>

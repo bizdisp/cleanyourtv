@@ -12,7 +12,7 @@ same story carried word for word by two papers (agency copy) is shown once.
 Left and Right on the remote page back and forth through the headlines, at once, and the timer starts again. Any other
 key wakes the TV back to where it was.
 
-Package `com.gathin.newsdream`. You see it as **News** (Danish: **Nyheder**) in the TV's screensaver settings. On
+Package `com.bizdisp.newsdream`. You see it as **News** (Danish: **Nyheder**) in the TV's screensaver settings. On
 cleanyourtv's Home it is also a module card, **News**: OK shows the headlines at once, Left and Right page through
 them, and any other key goes back to Home, as in the screensaver.
 

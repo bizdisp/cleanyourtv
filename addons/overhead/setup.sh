@@ -39,7 +39,7 @@ PY=venv/bin/python
 [ -x "$PY" ] || PY=venv/Scripts/python.exe
 [ -x "$PY" ] || { echo "run: python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt" >&2; exit 1; }
 export MSYS_NO_PATHCONV=1
-PKG=com.gathin.overhead
+PKG=com.bizdisp.overhead
 DREAM=$PKG/.OverheadDream
 URI=content://$PKG.files
 TMP=/data/local/tmp/cyt-overhead.txt

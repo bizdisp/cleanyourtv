@@ -93,16 +93,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
-LAUNCHER_PKG = "com.gathin.tvhome"
+LAUNCHER_PKG = "com.bizdisp.tvhome"
 # The launcher does not always run under its default id: some firmware only lets a package name it allowlists be
 # Home, so launcher/app/build.gradle takes -PlauncherApplicationId and the device notes send people there
 # (docs/devices/xiaomi-mitv-mftr0-debloat-home.md wants com.ts.launcher on a China Xiaomi set, and
 # docs/devices/skyworth-7t861-a23.md com.coocaa.tvhome on a Coocaa one). The activity class does not move with
-# the id - it is always <applicationId>/com.gathin.tvhome.MainActivity - so the TV is asked which package wears
+# the id - it is always <applicationId>/com.bizdisp.tvhome.MainActivity - so the TV is asked which package wears
 # it, with the same HOME query tools/disable.sh reads its claimants with. status read the default id and its
 # directory, so on such a set it answered "launcher: not installed" about an installed launcher and "theme: none
 # (the built-in config.xml)" about a theme it had just pushed (#3703).
-LAUNCHER_ACTIVITY = "com.gathin.tvhome.MainActivity"
+LAUNCHER_ACTIVITY = "com.bizdisp.tvhome.MainActivity"
 CLAIM_QUERY = "cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.HOME"
 LAUNCHER_ID = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+$")
 
@@ -1294,7 +1294,7 @@ def tv(command, quiet=False):
 def launcher_package():
     """The package the TV answers HOME with, when it wears this launcher's MainActivity, else the default id.
 
-    `com.gathin.tvhome` stays the answer for a TV that says nothing: it is the build almost every reader has, and a
+    `com.bizdisp.tvhome` stays the answer for a TV that says nothing: it is the build almost every reader has, and a
     set that cannot answer the query (an Android 8 firmware without `cmd package query-activities`) still gets the
     directory that build writes.
     """

@@ -7,7 +7,7 @@ glow flickering in the bottom-right corner and a small clock. The photos are in 
 
 On cleanyourtv's Home it is also a module card, **Haunted**: press OK on it to start it at once, and Back to leave.
 
-- Package: `com.gathin.haunted`
+- Package: `com.bizdisp.haunted`
 - Author: CleanYourTV contributors
 - Tested on: Xiaomi Mi TV 4A (MiTV-MOOQ1), Android 10, 29 Oct 2026: crossfade, bats, ghost, glow and clock all show; 3,021 frames, 0.4% janky, 99th percentile 5 ms; any key wakes it
 
@@ -45,7 +45,7 @@ TV_HOST=<tv ip> addons/haunted/build-and-install.sh --uninstall
 ```
 
 puts the previous screensaver back and removes the app. Without the script: pick another screensaver in Settings, then
-`TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.gathin.haunted'`.
+`TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm uninstall com.bizdisp.haunted'`.
 
 ## Change the look
 

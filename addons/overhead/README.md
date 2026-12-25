@@ -11,7 +11,7 @@ Six looks: **Night radar** (green rings and a turning sweep), **Light minimal**,
 drawing in muted slate, no glow), **Retro CRT** (amber, scanlines),
 **Aeronautical chart** (navy, compass rose, planes coloured by altitude) and **Aurora** (slow coloured veils).
 
-The screensaver takes no keys: any key wakes the TV back to where it was. Package `com.gathin.overhead`. On Android TV it is
+The screensaver takes no keys: any key wakes the TV back to where it was. Package `com.bizdisp.overhead`. On Android TV it is
 listed as **Overhead** in the TV's screensaver settings; Google TV's settings offer only Google's own Ambient
 screensaver, so there `setup.sh` makes Overhead the screensaver. On cleanyourtv's Home it is also a module card, **Overhead**: OK
 shows the picture at once, Left and Right change the style (and keep it, for the screensaver too), OK opens the

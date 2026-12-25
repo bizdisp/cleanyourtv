@@ -15,7 +15,7 @@
         android:banner="@drawable/banner"
         android:supportsRtl="true">
 
-        <!-- `settings put secure screensaver_components com.gathin.overhead/.OverheadDream` (setup.sh does it). -->
+        <!-- `settings put secure screensaver_components com.bizdisp.overhead/.OverheadDream` (setup.sh does it). -->
         <service
             android:name=".OverheadDream"
             android:label="@string/dream_name"
@@ -57,7 +57,7 @@
              don't, so no other app can move the map. -->
         <provider
             android:name=".FilesProvider"
-            android:authorities="com.gathin.overhead.files"
+            android:authorities="com.bizdisp.overhead.files"
             android:exported="true"
             android:permission="android.permission.WRITE_SECURE_SETTINGS" />
     </application>

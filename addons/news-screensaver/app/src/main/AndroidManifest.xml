@@ -14,7 +14,7 @@
         android:banner="@drawable/banner"
         android:supportsRtl="true">
 
-        <!-- `settings put secure screensaver_components com.gathin.newsdream/.NewsDream` (setup.sh does it). -->
+        <!-- `settings put secure screensaver_components com.bizdisp.newsdream/.NewsDream` (setup.sh does it). -->
         <service
             android:name=".NewsDream"
             android:label="@string/dream_name"
@@ -55,7 +55,7 @@
              ordinary apps don't, so no other app can change the feeds. -->
         <provider
             android:name=".FilesProvider"
-            android:authorities="com.gathin.newsdream.files"
+            android:authorities="com.bizdisp.newsdream.files"
             android:exported="true"
             android:permission="android.permission.WRITE_SECURE_SETTINGS" />
     </application>

@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.gathin.overhead'
+    namespace 'com.bizdisp.overhead'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.gathin.overhead'
+        applicationId 'com.bizdisp.overhead'
         // Android 8 and up, as the launcher.
         minSdk 26
         targetSdk 34
